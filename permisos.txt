@@ -3,3 +3,4 @@
 # Para dar o quitar permiso, edita la linea y guarda. El launcher lo lee cada vez que arranca.
 
 IPZ7TFNEVTOUUUC4 allow
+ABCD1234EFGH5678 allow

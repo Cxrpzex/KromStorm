@@ -1,0 +1,5 @@
+# Permisos de KromStorm. Una linea por persona:  <clave sin guiones>  <estado>
+# estados:  allow = puede usarlo   |   block = no puede   |   wipe = se le borra KromStorm
+# Para dar o quitar permiso, edita la linea y guarda. El launcher lo lee cada vez que arranca.
+
+IPZ7TFNEVTOUUUC4 allow
